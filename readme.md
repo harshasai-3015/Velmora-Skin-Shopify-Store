@@ -107,4 +107,4 @@ Designed and customized the complete Shopify storefront including:
 
 ## Author
 
-Harsha Bodapati
+Harsha Vardhan Bodapati
