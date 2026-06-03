@@ -85,11 +85,6 @@ https://velmoraskin-official.myshopify.com
 
 ---
 
-### Sign In Page
-
-![Sign In Page](screenshots/signin-page.png)
-
----
 
 ## My Role
 
